@@ -35,7 +35,7 @@ class Body(BaseModel):
     static: bool = False
 
     @model_validator(mode="after")
-    def check_dimensions(self) -> "Body":
+    def check_dimensions(self) -> Body:
         if self.type == "circle":
             if self.r is None:
                 raise ValueError("circle bodies require r")
@@ -54,7 +54,7 @@ class PinConstraint(BaseModel):
     stiffness: float = Field(default=1.0, gt=0.0, le=1.0)
 
     @model_validator(mode="after")
-    def check_point(self) -> "PinConstraint":
+    def check_point(self) -> PinConstraint:
         keys = set(self.point.keys())
         if keys != {"x", "y"}:
             raise ValueError("point must have exactly x and y keys")
@@ -75,7 +75,7 @@ class SceneGraph(BaseModel):
     hints: list[str] = Field(default_factory=list, max_length=8)
 
     @model_validator(mode="after")
-    def check_constraint_targets(self) -> "SceneGraph":
+    def check_constraint_targets(self) -> SceneGraph:
         ids = {body.id for body in self.bodies if body.id}
         for constraint in self.constraints:
             if constraint.body not in ids:

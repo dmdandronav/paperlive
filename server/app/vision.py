@@ -9,7 +9,8 @@ from __future__ import annotations
 import base64
 import hashlib
 import os
-from typing import Callable, Protocol
+from collections.abc import Callable
+from typing import Protocol
 
 from .samples import get_sample, list_samples, load_scene
 from .schema import SceneGraph, SceneParseError, parse_scene
