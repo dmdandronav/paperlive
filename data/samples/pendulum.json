@@ -1,0 +1,12 @@
+{
+  "title": "Pendulum",
+  "bodies": [
+    { "id": "beam", "type": "rect", "x": 0.5, "y": 0.12, "w": 0.5, "h": 0.03, "angle": 0, "static": true },
+    { "id": "bob", "type": "circle", "x": 0.72, "y": 0.42, "r": 0.05, "static": false }
+  ],
+  "constraints": [
+    { "body": "bob", "point": { "x": 0.5, "y": 0.135 }, "stiffness": 1.0 }
+  ],
+  "gravity": 1.0,
+  "hints": ["bob swings about the drawn pivot"]
+}

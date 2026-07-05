@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <filter id="rough2"><feTurbulence type="fractalNoise" baseFrequency="0.015" numOctaves="2" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="4"/></filter>
+  </defs>
+  <rect width="800" height="600" fill="#f6efe0"/>
+  <g stroke="#2b2620" stroke-width="4" fill="none" stroke-linecap="round" filter="url(#rough2)">
+    <!-- ceiling beam -->
+    <path d="M202 66 C 320 60, 500 70, 598 64"/>
+    <path d="M240 60 l14 -16 M300 60 l14 -16 M360 60 l14 -16 M420 60 l14 -16 M480 60 l14 -16 M540 60 l14 -16" stroke-width="3"/>
+    <!-- pivot -->
+    <circle cx="400" cy="81" r="7" fill="#2b2620"/>
+    <!-- string to bob -->
+    <path d="M400 84 C 458 138, 522 196, 574 246" stroke-dasharray="10 9" stroke-width="3"/>
+    <!-- bob -->
+    <circle cx="576" cy="252" r="40"/>
+    <path d="M562 240 q12 -9 26 -2"/>
+    <!-- swing arc -->
+    <path d="M250 280 C 330 330, 470 330, 560 300" stroke-dasharray="4 10" stroke-width="3" opacity="0.7"/>
+    <path d="M250 280 l22 0 M250 280 l8 20" stroke-width="3"/>
+  </g>
+  <g fill="#2b2620" font-family="Comic Sans MS, Segoe Print, cursive" font-size="26">
+    <text x="616" y="220">m</text>
+    <text x="430" y="140">L</text>
+  </g>
+</svg>

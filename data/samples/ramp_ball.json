@@ -1,0 +1,11 @@
+{
+  "title": "Ramp & Ball",
+  "bodies": [
+    { "id": "ball", "type": "circle", "x": 0.2, "y": 0.32, "r": 0.045, "static": false },
+    { "id": "ramp", "type": "ramp", "x": 0.46, "y": 0.55, "w": 0.66, "h": 0.035, "angle": 18, "static": true },
+    { "id": "floor", "type": "rect", "x": 0.5, "y": 0.93, "w": 0.96, "h": 0.05, "angle": 0, "static": true }
+  ],
+  "constraints": [],
+  "gravity": 1.0,
+  "hints": ["ball rolls down the ramp"]
+}

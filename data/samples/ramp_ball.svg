@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <filter id="rough"><feTurbulence type="fractalNoise" baseFrequency="0.015" numOctaves="2" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="4"/></filter>
+  </defs>
+  <rect width="800" height="600" fill="#f6efe0"/>
+  <g stroke="#2b2620" stroke-width="4" fill="none" stroke-linecap="round" filter="url(#rough)">
+    <!-- ball -->
+    <circle cx="160" cy="192" r="36"/>
+    <path d="M148 180 q10 -8 22 -2"/>
+    <!-- ramp: from (117,268) to (619,392), 18 degrees -->
+    <path d="M114 264 C 250 292, 470 348, 622 390"/>
+    <path d="M120 286 C 255 312, 468 366, 616 408" stroke-width="3" opacity="0.8"/>
+    <!-- hatching under ramp -->
+    <path d="M180 300 l-16 18 M260 320 l-16 18 M340 340 l-16 18 M420 360 l-16 18 M500 378 l-16 18"/>
+    <!-- floor -->
+    <path d="M18 546 C 220 540, 560 552, 782 546"/>
+    <path d="M60 560 l-18 20 M160 560 l-18 20 M260 560 l-18 20 M360 560 l-18 20 M460 560 l-18 20 M560 560 l-18 20 M660 560 l-18 20 M752 560 l-18 20" stroke-width="3"/>
+    <!-- motion arrow -->
+    <path d="M226 210 C 280 226, 330 248, 372 274" stroke-width="3"/>
+    <path d="M372 274 l-20 -4 M372 274 l-4 -20" stroke-width="3"/>
+  </g>
+  <g fill="#2b2620" font-family="Comic Sans MS, Segoe Print, cursive" font-size="26">
+    <text x="392" y="258">v?</text>
+    <text x="640" y="330">θ = 18°</text>
+  </g>
+</svg>

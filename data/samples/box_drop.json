@@ -1,0 +1,12 @@
+{
+  "title": "Box Drop",
+  "bodies": [
+    { "id": "floor", "type": "rect", "x": 0.5, "y": 0.92, "w": 0.96, "h": 0.05, "angle": 0, "static": true },
+    { "id": "box1", "type": "rect", "x": 0.55, "y": 0.8, "w": 0.16, "h": 0.14, "angle": 0, "static": false },
+    { "id": "box2", "type": "rect", "x": 0.57, "y": 0.62, "w": 0.13, "h": 0.12, "angle": 3, "static": false },
+    { "id": "ball", "type": "circle", "x": 0.52, "y": 0.15, "r": 0.05, "static": false }
+  ],
+  "constraints": [],
+  "gravity": 1.0,
+  "hints": ["ball drops onto the stacked boxes"]
+}

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <filter id="rough3"><feTurbulence type="fractalNoise" baseFrequency="0.015" numOctaves="2" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="4"/></filter>
+  </defs>
+  <rect width="800" height="600" fill="#f6efe0"/>
+  <g stroke="#2b2620" stroke-width="4" fill="none" stroke-linecap="round" filter="url(#rough3)">
+    <!-- floor -->
+    <path d="M18 540 C 240 534, 560 546, 782 540"/>
+    <path d="M80 554 l-18 20 M200 554 l-18 20 M320 554 l-18 20 M440 554 l-18 20 M560 554 l-18 20 M680 554 l-18 20" stroke-width="3"/>
+    <!-- box1 (bottom): center (440,480) 128x84 -->
+    <path d="M378 440 L 504 436 L 506 522 L 376 524 Z"/>
+    <!-- box2 (top): center (456,372) 104x72, slight tilt -->
+    <path d="M406 340 L 508 334 L 512 406 L 402 410 Z"/>
+    <!-- ball high up -->
+    <circle cx="416" cy="90" r="40"/>
+    <path d="M402 78 q12 -9 26 -2"/>
+    <!-- drop arrow -->
+    <path d="M416 146 L 416 250" stroke-width="3"/>
+    <path d="M416 250 l-12 -18 M416 250 l12 -18" stroke-width="3"/>
+  </g>
+  <g fill="#2b2620" font-family="Comic Sans MS, Segoe Print, cursive" font-size="26">
+    <text x="440" y="200">g</text>
+    <text x="530" y="470">?</text>
+  </g>
+</svg>
